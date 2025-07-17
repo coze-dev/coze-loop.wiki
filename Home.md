@@ -1,4 +1,4 @@
-**CozeLoop Community**
+**CozeLoop Open-source Edition**
 
 **Next generation AI Agent Optimization Platform**
 
