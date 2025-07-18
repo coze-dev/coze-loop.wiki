@@ -7,4 +7,4 @@
 * [模型配置](5.-模型配置) | [Model configuration](5.-Model-configuration)
 * [代码开发与测试](6.-代码开发与测试) | [Code development and testing](6.-Code-development-and-testing)
 * [故障排查](7.-故障排查) | [Troubleshooting](7.-Troubleshooting)
-* [社区版使用 CozeLoop SDK](8.-社区版使用-CozeLoop-SDK) | [CozeLoop SDK](8.-Community-edition-uses-CozeLoop-SDK)
+* [开源版使用 CozeLoop SDK](8.-社区版使用-CozeLoop-SDK) | [CozeLoop SDK](8.-Open-source-edition-uses-CozeLoop-SDK)
