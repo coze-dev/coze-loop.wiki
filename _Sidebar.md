@@ -1,6 +1,6 @@
 [Home](Home)
 
-* [什么是 CozeLoop](1.-什么是-CozeLoop) | [What is CozeLoop](1.-What-is-CozeLoop)
+* [什么是 CozeLoop](1.-什么是-CozeLoop) | [What is CozeLoop](1.-What-is-Coze-Loop)
 * [快速开始](2.-快速开始) | [Quick Start](2.-Quickstart)
 * [系统架构](3.-系统架构) | [Architecture](3.-Architecture)
 * [服务启动模式](4.-服务启动模式) | [Service startup modes](4.-Service-startup-modes)
