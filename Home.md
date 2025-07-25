@@ -1,7 +1,7 @@
-**CozeLoop Open-source Edition**
+**Coze Loop Open-source Edition**
 
 **Next generation AI Agent Optimization Platform**
 
-[**What is CozeLoop**](1.-What-is-CozeLoop) | [**Quick Start**](2.-Quickstart)
+[**What is Coze Loop**](1.-What-is-CozeLoop) | [**Quick Start**](2.-Quickstart)
 
-![image](https://github.com/user-attachments/assets/afca7546-58aa-4944-a5a6-bcb46a6bbd62)
+![image](https://p9-arcosite.byteimg.com/tos-cn-i-goo7wpa0wc/0fe1a642aae842c298076335b6a393bf~tplv-goo7wpa0wc-image.image)
